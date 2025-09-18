@@ -1,0 +1,2 @@
+# dinamikustablazat
+Dinamikus Táblázat
